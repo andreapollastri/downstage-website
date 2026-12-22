@@ -1,18 +1,18 @@
 {
- "version": "1.4.0",
- "date": "2026-10-18",
- "notes": "Downstage 1.4: PUMP IT, a one-knob bus compressor built into the master — a gentle glue to the left, a squashed mix that pumps on the kick to the right, its gain-reduction meter on the strip and in the full master; the mixing assistant can switch it in and set it. A new demo song, “Kreuzberg”: Berlin synth-pop at 118 BPM in 24 channels, every sound synthesised, mixed with groups, VCAs, effects, outboard, amps, PUMP IT, rides, takes and notes. The guide in six languages describes everything with new screenshots: stereo channels in one slot, the input monitor switch, the new top bar, the built-in templates.",
+ "version": "1.5.0",
+ "date": "2026-12-22",
+ "notes": "Better UX",
  "minimumSystemVersion": "13.0",
  "arch": "arm64",
  "zip": {
-  "url": "https://downstage.it/downloads/Downstage-1.4.0-macOS-arm64.zip",
-  "sha256": "fb94e02b9c900958754f1987391ac2520c8cb0ccde8a77191ea0c30a75cf839a",
-  "size": 142224464
+  "url": "https://downstage.it/downloads/Downstage-1.5.0-macOS-arm64.zip",
+  "sha256": "9677b964c27e9f54ec9a7d7edfb4d4c019132d812d7ef0a33d1d4c7f901f7b98",
+  "size": 141642210
  },
  "dmg": {
-  "url": "https://downstage.it/downloads/Downstage-1.4.0-macOS-arm64.dmg",
-  "sha256": "59588f05efe76782cf76b8a45cfc5aa66d72bb8aed2f1736f847c7c0e4a25325",
-  "size": 145247466
+  "url": "https://downstage.it/downloads/Downstage-1.5.0-macOS-arm64.dmg",
+  "sha256": "03babc14fdc7d705695bf91e61fe801a7d0e6016576390d2808322f313e7d929",
+  "size": 144590377
  },
- "signature": "hOoBqSBJ2wj3lvrmr3Fa0q3aXRdjCNdzj0qhz7PHoiINk2QtDDihZfQdHqw60CFb4YeOI29ztrPEbwgZDai4Dg=="
+ "signature": "fQQ0BsK2uRYMAFD/Qsi2Ksh674iXFuzVF/JliP1L9JDclq1SAvhW/JIZ2u0ow1rey9XycIzdsr9hprIjy1ANBA=="
 }
